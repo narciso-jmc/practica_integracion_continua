@@ -38,26 +38,26 @@ package com.iescastelar;
  */
 public class DemoCalculadora {
 
-    /**
-     * Punto de entrada del programa de demostración.
-     *
-     * <p>Realiza las siguientes operaciones y muestra el resultado por
-     * consola:</p>
-     * <ul>
-     *   <li>Suma de 2 y 3</li>
-     *   <li>Resta de 2 y 3</li>
-     *   <li>Comprobación de si 1223 es par</li>
-     * </ul>
-     *
-     * @param args argumentos de línea de comandos; no se utilizan
-     */
-    public static void main(String[] args) {
-        Calculadora calculadora = new Calculadora();
+  /**
+   * Punto de entrada del programa de demostración.
+   *
+   * <p>Realiza las siguientes operaciones y muestra el resultado por
+   * consola:</p>
+   * <ul>
+   *   <li>Suma de 2 y 3</li>
+   *   <li>Resta de 2 y 3</li>
+   *   <li>Comprobación de si 1223 es par</li>
+   * </ul>
+   *
+   * @param args argumentos de línea de comandos; no se utilizan
+   */
+  public static void main(String[] args) {
+    Calculadora calculadora = new Calculadora();
 
-        System.out.println("=== DEMO DE CALCULADORA ===");
-        System.out.println("\t3 + 2 = " + calculadora.sumar(2, 3));
-        System.out.println("\t3 - 2 = " + calculadora.restar(2, 3));
-        System.out.println("\t1223 es par= " + calculadora.esPar(1223));
-        System.out.println("\n");
-    }
+    System.out.println("=== DEMO DE CALCULADORA ===");
+    System.out.println("\t3 + 2 = " + calculadora.sumar(2, 3));
+    System.out.println("\t3 - 2 = " + calculadora.restar(2, 3));
+    System.out.println("\t1223 es par= " + calculadora.esPar(1223));
+    System.out.println("\n");
+  }
 }
