@@ -9,3 +9,9 @@ Ejecutar el lintern:
 
 Ejecutar SpotBugs:
 	lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
+
+Compilar los test:
+	javac -d compilados/ -cp compilados:lib/junit-platform-console-standalone-1.14.5.jar fuentes/com/iescastelar/test/*.java
+
+Ejecutar los test:
+	java -jar lib/junit-platform-console-standalone-1.14.5.jar -cp compilados/ --scan-class-path
