@@ -39,15 +39,3 @@ jobs:
       - name: Ejecutar Spotbugs
         run: |
           lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
-
-      - name: Generar Documentación
-        run: |
-          javadoc -d docs -author -version fuentes/com/iescastelar/*.java
-
-      - name: Subir la documentación
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: docs
-
-      - name: Publicar la documentación en Pages de GitHub
-        uses: actions/deploy-pages@v5
